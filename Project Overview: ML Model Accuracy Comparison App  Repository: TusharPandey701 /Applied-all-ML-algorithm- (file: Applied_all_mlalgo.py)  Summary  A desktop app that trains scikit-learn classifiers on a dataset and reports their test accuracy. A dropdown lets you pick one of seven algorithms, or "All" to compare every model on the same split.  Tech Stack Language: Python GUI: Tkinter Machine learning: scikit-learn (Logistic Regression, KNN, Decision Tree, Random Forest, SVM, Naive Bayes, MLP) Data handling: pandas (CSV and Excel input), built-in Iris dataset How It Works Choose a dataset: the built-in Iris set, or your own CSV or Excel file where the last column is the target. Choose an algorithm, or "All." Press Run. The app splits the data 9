@@ -1,0 +1,22 @@
+Project Overview: ML Model Accuracy Comparison App
+
+Repository: TusharPandey701 / Applied-all-ML-algorithm- (file: Applied_all_mlalgo.py)
+
+Summary
+
+A desktop app that trains scikit-learn classifiers on a dataset and reports their test accuracy. A dropdown lets you pick one of seven algorithms, or "All" to compare every model on the same split.
+
+Tech Stack
+Language: Python
+GUI: Tkinter
+Machine learning: scikit-learn (Logistic Regression, KNN, Decision Tree, Random Forest, SVM, Naive Bayes, MLP)
+Data handling: pandas (CSV and Excel input), built-in Iris dataset
+How It Works
+Choose a dataset: the built-in Iris set, or your own CSV or Excel file where the last column is the target.
+Choose an algorithm, or "All."
+Press Run. The app splits the data 90/10, trains the model(s), and displays test accuracy as labels in the window.
+Skills Demonstrated
+Structuring a small GUI app around a single controller class
+Wiring multiple scikit-learn models behind one interface
+Loading CSV and Excel files and handling unsupported formats
+Basic error messaging in the UI
